@@ -6,6 +6,18 @@ FIN 8 originated as a 2022 MSc Data Science team prototype at the University of 
 
 **Status:** reproducible synthetic analytics prototype; Python/SQLite checks passed locally. Power BI implementation is a design specification, not a delivered PBIX.
 
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-SQLite-224B70?logo=sqlite&logoColor=white) ![Analytics](https://img.shields.io/badge/Product%20Analytics-Experimentation-168469) ![Tests](https://img.shields.io/badge/Local%20tests-20%2F20-168469) ![Data](https://img.shields.io/badge/Data-Synthetic-54758D)
+
+| Synthetic learners | Learning events | Activation D0–D6 | D7 retention |
+|:---:|:---:|:---:|:---:|
+| **5,000** | **32,889** | **63.40%** | **23.89%** |
+
+![FIN 8 analytical preview](assets/dashboard_preview.png)
+
+*All metrics are generated from synthetic data; this is a Python-generated preview, not a deployed dashboard or real product outcome.*
+
+**Explore:** [Warehouse & data quality](notebooks/01_data_warehouse_quality.ipynb) · [Funnel & retention](notebooks/02_product_funnel_retention.ipynb) · [Experimentation & segmentation](notebooks/03_experiment_quiz_segmentation.ipynb) · [Test evidence](reports/test_log.txt) · [Vietnamese guide](docs/HUONG_DAN_VI.md)
+
 ## 01 · Business problem
 Where do learners disengage, how can onboarding be improved, and how can progress and learning behavior be measured? The simulated product team needs trustworthy KPIs, an experiment decision and actionable learner segments.
 
@@ -51,8 +63,6 @@ Primary and foreign keys, dates, event order, quiz bounds, assignment consistenc
 Simulated onboarding activation: control 58.62%, treatment 68.19%, +9.57 percentage points (95% CI +6.86 to +12.27 pp). The generator intentionally encodes treatment effects; this is a demonstration of analysis, not evidence of actual impact. D7 guardrail is exploratory. The highest tested silhouette was K=5 (0.741).
 
 ## 07 · Dashboard and visualization
-![FIN 8 analytical preview generated with Python](assets/dashboard_preview.png)
-
 [Power BI design](powerbi/DASHBOARD_SPEC.md) · [DAX measure specification](powerbi/measures.dax)
 
 ## 08 · Recommendations
@@ -90,3 +100,5 @@ The three notebooks include locally executed Python outputs (not a hosted Jupyte
 | reports | KPI, experiment, segmentation and test evidence |
 | powerbi | Dashboard and DAX specifications |
 | docs | Metric contract, data dictionary, Vietnamese guide |
+
+| assets | Python-generated dashboard preview |

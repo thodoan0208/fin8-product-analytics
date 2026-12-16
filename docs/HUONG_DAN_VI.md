@@ -3,23 +3,12 @@
 ## Bước 1 — Giữ nguyên MSc
 Không sửa, xóa, rename hay upload đè repository Financial-Literacy-Application. FIN 8 năm 2022 là dự án nhóm học thuật; FIN 8 Product Analytics là bài thực hành độc lập sử dụng dữ liệu giả lập, không phải ứng dụng đã triển khai.
 
-## Bước 2 — Tạo GitHub repository
-1. Giải nén FIN8_Product_Analytics_Portfolio.zip.
-2. Tạo repo mới tại https://github.com/new, tên `fin8-product-analytics`. Chọn Public nếu muốn nhà tuyển dụng xem. Không tự tạo thêm README nếu upload README có sẵn.
-3. Vào repo > Add file > Upload files (repo trống có thể hiện link uploading an existing file).
-4. Mở thư mục fin8_product_analytics, kéo **nội dung bên trong** gồm README.md, requirements.txt và các thư mục vào repo. Không chỉ upload ZIP hoặc bọc thêm thư mục cha. Kiểm tra README.md nằm ở thư mục gốc. Có thể dùng Git CLI nếu giao diện không giữ cấu trúc.
-5. Commit: `Add synthetic FIN 8 product analytics portfolio`.
-6. Xem README, ảnh preview, các notebook. Chỉ public khi đã rà soát nội dung.
-
-Git CLI tùy chọn (chạy trong thư mục đã giải nén, repo GitHub mới phải tồn tại):
-```bash
-git init
-git add .
-git commit -m "Add synthetic FIN 8 product analytics portfolio"
-git branch -M main
-git remote add origin https://github.com/thodoan0208/fin8-product-analytics.git
-git push -u origin main
-```
+## Bước 2 — Cập nhật GitHub repository
+Repository hiện tại: https://github.com/thodoan0208/fin8-product-analytics. Cấu trúc đã được khôi phục; không cần tạo repo mới hay upload lại toàn bộ. Nhánh `backup-before-cleanup-20261216` giữ nguyên trạng thái trước khi dọn.
+1. Khi cập nhật file, mở đúng thư mục (notebooks, data, reports, assets, src...) rồi chọn Add file > Upload files.
+2. Giữ README.md ở root và không upload nguyên ZIP hoặc dồn file vào root.
+3. Nếu cập nhật nhiều thư mục, clone repo về máy, sao chép file đúng đường dẫn, kiểm tra `git status`, rồi commit và push. Không force push.
+4. Không thay đổi repo MSc Financial-Literacy-Application.
 
 ## Bước 3 — Chạy Python trên máy
 Mở terminal tại thư mục chứa README.md; khuyến nghị Python 3.12. Thực hiện lệnh ở mục Reproduce của README. Khi regenerate, dữ liệu và báo cáo trong project được tạo lại. Xem reports/test_log.txt để đối chiếu kiểm thử có sẵn; chạy test để kiểm tra máy của bạn.
