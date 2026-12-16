@@ -1,0 +1,5 @@
+course_id,course_name,eligible_users,starters,completers,lesson_starts,lesson_completions,lesson_completion_rate,course_completion_rate
+1,Budgeting Basics,1039,655,105,1599,1454,0.9093183239524703,0.16030534351145037
+2,Saving & Goals,1056,671,99,1587,1438,0.906112161310649,0.14754098360655737
+3,Investment Literacy,1038,667,91,1562,1395,0.8930857874519846,0.136431784107946
+4,Financial Planning,1088,692,107,1666,1500,0.9003601440576231,0.1546242774566474

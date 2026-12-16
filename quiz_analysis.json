@@ -1,0 +1,10 @@
+{
+  "pairs": 2206,
+  "pre_mean": 52.03943789664551,
+  "post_mean": 65.65457842248414,
+  "gain_mean": 13.615140525838623,
+  "ci_low": 13.235258011200505,
+  "ci_high": 13.99502304047674,
+  "paired_t_p": 0.0,
+  "interpretation": "Selected matched completers; descriptive association, not causal learning impact."
+}

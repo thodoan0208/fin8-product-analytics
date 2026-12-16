@@ -1,0 +1,8 @@
+{
+  "all_assignments": 5000,
+  "control": 2500,
+  "treatment": 2500,
+  "srm_p": 1.0,
+  "primary": "activation D0-D6",
+  "guardrail": "exact D7 retention; exploratory CI, no formal noninferiority test"
+}

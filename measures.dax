@@ -1,0 +1,39 @@
+// Import user_metrics.csv as user_metrics; quiz_pairs.csv as quiz_pairs.
+// Create each measure separately in Power BI Desktop; these are specifications.
+Signups = COUNTROWS(user_metrics)
+
+Eligible D7 = SUM(user_metrics[eligible_d7])
+
+Activation Users = CALCULATE(SUM(user_metrics[activated_7]), user_metrics[eligible_d7] = 1)
+
+Activation Rate = DIVIDE([Activation Users], [Eligible D7])
+
+D1 Retention = DIVIDE(CALCULATE(SUM(user_metrics[retained_d1]), user_metrics[eligible_d1] = 1), SUM(user_metrics[eligible_d1]))
+
+D7 Retention = DIVIDE(CALCULATE(SUM(user_metrics[retained_d7]), user_metrics[eligible_d7] = 1), [Eligible D7])
+
+D30 Retention = DIVIDE(CALCULATE(SUM(user_metrics[retained_d30]), user_metrics[eligible_d30] = 1), SUM(user_metrics[eligible_d30]))
+
+Mature D30 Signups = SUM(user_metrics[eligible_d30])
+
+Course Starters D30 = CALCULATE(COUNTROWS(user_metrics), user_metrics[eligible_d30] = 1, user_metrics[starts_30] > 0)
+
+First Completion D30 = CALCULATE(COUNTROWS(user_metrics), user_metrics[eligible_d30] = 1, user_metrics[completions_30] > 0)
+
+Course Completers D30 = CALCULATE(COUNTROWS(user_metrics), user_metrics[eligible_d30] = 1, user_metrics[completions_30] = 4)
+
+Course Completion Rate = DIVIDE([Course Completers D30], [Course Starters D30])
+
+Lesson Completion Rate = DIVIDE(CALCULATE(SUM(user_metrics[completions_30]), user_metrics[eligible_d30] = 1), CALCULATE(SUM(user_metrics[starts_30]), user_metrics[eligible_d30] = 1))
+
+Avg Active Days D0-D6 = CALCULATE(AVERAGE(user_metrics[active_days_7]), user_metrics[eligible_d7] = 1)
+
+Mean Paired Quiz Gain = AVERAGE(quiz_pairs[score_gain])
+
+Paired Learners = COUNTROWS(quiz_pairs)
+
+Control Activation = CALCULATE([Activation Rate], user_metrics[variant] = "Control")
+
+Treatment Activation = CALCULATE([Activation Rate], user_metrics[variant] = "Treatment")
+
+Activation Lift pp = 100 * ([Treatment Activation] - [Control Activation])

@@ -1,0 +1,25 @@
+test_01_population (tests.test_data.TestFIN8.test_01_population) ... ok
+test_02_fk (tests.test_data.TestFIN8.test_02_fk) ... ok
+test_03_no_events_before_signup (tests.test_data.TestFIN8.test_03_no_events_before_signup) ... ok
+test_04_cutoff (tests.test_data.TestFIN8.test_04_cutoff) ... ok
+test_05_event_id (tests.test_data.TestFIN8.test_05_event_id) ... ok
+test_06_one_session_per_day (tests.test_data.TestFIN8.test_06_one_session_per_day) ... ok
+test_07_valid_session (tests.test_data.TestFIN8.test_07_valid_session) ... ok
+test_08_no_duplicate_milestone (tests.test_data.TestFIN8.test_08_no_duplicate_milestone) ... ok
+test_09_complete_after_start (tests.test_data.TestFIN8.test_09_complete_after_start) ... ok
+test_10_lesson_belongs_to_course (tests.test_data.TestFIN8.test_10_lesson_belongs_to_course) ... ok
+test_11_assignment_complete (tests.test_data.TestFIN8.test_11_assignment_complete) ... ok
+test_12_eligibility (tests.test_data.TestFIN8.test_12_eligibility) ... ok
+test_13_activation_independent (tests.test_data.TestFIN8.test_13_activation_independent) ... ok
+test_14_retention_independent (tests.test_data.TestFIN8.test_14_retention_independent) ... ok
+test_15_course_counts (tests.test_data.TestFIN8.test_15_course_counts) ... ok
+test_16_quiz_pairs (tests.test_data.TestFIN8.test_16_quiz_pairs) ... ok
+test_17_cohort_reconciliation (tests.test_data.TestFIN8.test_17_cohort_reconciliation) ... ok
+test_18_daily_reconciliation (tests.test_data.TestFIN8.test_18_daily_reconciliation) ... ok
+test_19_experiment_reconciliation (tests.test_data.TestFIN8.test_19_experiment_reconciliation) ... ok
+test_20_determinism (tests.test_data.TestFIN8.test_20_determinism) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.403s
+
+OK
